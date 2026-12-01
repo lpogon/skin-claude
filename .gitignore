@@ -1,0 +1,10 @@
+# Personaje propio de cada persona: se carga con /personaje, no se publica.
+character.svg
+
+# Archivos que genera la app al cargar el mod.
+lente-turquesa/.claude-plugin/types/
+lente-turquesa/tsconfig.json
+
+# Herramientas locales de desarrollo (rutas de este computador).
+sincronizar.ps1
+preview/

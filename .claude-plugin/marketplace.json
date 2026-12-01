@@ -1,0 +1,11 @@
+{
+  "name": "skin-claude",
+  "owner": { "name": "local" },
+  "plugins": [
+    {
+      "name": "lente-turquesa",
+      "source": "./lente-turquesa",
+      "description": "Tema turquesa, gris carbón y rosa con globos de menú y franja borrosa al centro."
+    }
+  ]
+}
