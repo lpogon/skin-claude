@@ -1,4 +1,4 @@
-# Lente turquesa
+# Hatsune Miku Skin para Claude
 
 Tema para la app de escritorio de Claude (pestaña Code) y la app móvil.
 
